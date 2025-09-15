@@ -1,0 +1,7 @@
+{
+  "name": "ThinkLeap – Gamified AI Learning",
+  "description": "An AI-powered, child-friendly learning companion for students aged 8–16 that uses guided questions, gamification, and a friendly tone to teach various subjects.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
